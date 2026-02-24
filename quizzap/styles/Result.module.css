@@ -1,0 +1,80 @@
+.container {
+  background-color: #f4f6f9;
+  min-height: 100vh;
+  padding: 40px;
+  display: flex;
+  justify-content: center;
+}
+
+.card {
+  background-color: #ffffff;
+  padding: 40px;
+  border-radius: 10px;
+  width: 800px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.title {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.scoreBox {
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.scoreText {
+  font-size: 32px;
+  margin: 0;
+}
+
+.percentage {
+  font-size: 18px;
+  color: #555;
+}
+
+.progressBar {
+  height: 12px;
+  background-color: #e0e0e0;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.progressFill {
+  height: 100%;
+  background-color: #0070f3;
+  transition: width 0.5s ease;
+}
+
+.questionCard {
+  background-color: #fafafa;
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 15px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+.correct {
+  border-left: 6px solid #28a745;
+}
+
+.incorrect {
+  border-left: 6px solid #dc3545;
+}
+
+.button {
+  margin-top: 30px;
+  width: 100%;
+  padding: 12px;
+  background-color: #0070f3;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.button:hover {
+  background-color: #005dc1;
+}
